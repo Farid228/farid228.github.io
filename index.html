@@ -392,61 +392,180 @@
 
   <script>
     const DEFAULT_DATA = {
-      profile: {
-        name: "Farid Abdullayev",
-        location: "Riga, Latvia (EU / EET Timezone)",
-        headline: "Junior AI Engineer & Intelligent Agent Developer",
-        bio: "Computer Science & AI Engineering student based in Riga, Latvia, specializing in autonomous multi-agent workflows, Retrieval-Augmented Generation (RAG), and production-ready Python/TypeScript AI prototypes. Completed all 11 IBM AI Fundamentals certifications with full technical presentations and live system demonstrations, actively targeting AI/Software Engineering roles at leading Baltic tech hubs like Accenture Riga and EPAM Latvia.",
-        email: "abdullayevfarid@gmail.com",
-        cvUrl: "https://drive.google.com/file/d/1-dc3bfXAHpswiVjIVcItGED0tg5uyVTp/view?usp=sharing",
-        linkedinUrl: "https://www.linkedin.com/in/farid-abdullayev-247108243/",
-        githubUrl: "https://github.com/Farid228",
-        introVideoUrl: ""
+      "profile": {
+            "name": "Farid Abdullayev",
+            "location": "Riga, Latvia",
+            "headline": "Junior AI Engineer & Intelligent Agent Developer",
+            "bio": "Building autonomous multi-agent workflows, RAG pipelines, and practical AI prototypes. Completed all 11 IBM AI courses with full defense artifacts and targeting AI/Software roles in Riga and remote.",
+            "email": "abdullayevfarid@gmail.com",
+            "cvUrl": "https://drive.google.com/file/d/1-dc3bfXAHpswiVjIVcItGED0tg5uyVTp/view?usp=sharing",
+            "linkedinUrl": "https://www.linkedin.com/in/farid-abdullayev-247108243/",
+            "githubUrl": "https://github.com/Farid228"
       },
-      projects: [
-        {
-          id: "p1",
-          title: "RankPilot SEO Agency",
-          description: "Autonomous AI agency: 1 Project Manager + 7 AI employees, hosted online with a Boss Command Center.",
-          tags: ["Python", "LangGraph", "OpenAI API", "Streamlit"],
-          liveUrl: "https://rankpilot-seo-agency.streamlit.app/",
-          githubUrl: "https://github.com/Farid228/rankpilot-agency"
-        },
-        {
-          id: "p2",
-          title: "Autonomous SEO Agency",
-          description: "8 AI employees (1 PM + 7 specialists) turning a single URL into audits, keywords, content, outreach drafts, and KPI reports.",
-          tags: ["AI Agent", "Python"],
-          liveUrl: "https://docs.google.com/presentation/d/1WDr02yVj8x1HzYxnwTI82UzztiZCo0ms/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
-          githubUrl: "https://github.com/Farid228"
-        },
-        {
-          id: "p3",
-          title: "Pathfinder",
-          description: "AI agent that turns a job search into a structured day-by-day plan.",
-          tags: ["AI Agent", "Python"],
-          liveUrl: "https://claude.ai/artifact/7xcjWXDu5e3N6VVdUBPKKy",
-          githubUrl: "https://github.com/Farid228"
-        }
+      "projects": [
+            {
+                  "id": "p1",
+                  "title": "RankPilot SEO Agency",
+                  "description": "Autonomous AI agency: 1 Project Manager + 7 AI employees, hosted online with a Boss Command Center.",
+                  "tags": [
+                        "Python",
+                        "LangGraph",
+                        "OpenAI API",
+                        "Streamlit"
+                  ],
+                  "liveUrl": "https://rankpilot-seo-agency.streamlit.app/",
+                  "githubUrl": "https://github.com/Farid228/rankpilot-agency"
+            },
+            {
+                  "id": "p2",
+                  "title": "Autonomous SEO Agency",
+                  "description": "8 AI employees (1 PM + 7 specialists) turning a single URL into audits, keywords, content, outreach drafts, and KPI reports.",
+                  "tags": [
+                        "AI Agent",
+                        "Python"
+                  ],
+                  "liveUrl": "https://docs.google.com/presentation/d/1WDr02yVj8x1HzYxnwTI82UzztiZCo0ms/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "githubUrl": "https://github.com/Farid228"
+            },
+            {
+                  "id": "p3",
+                  "title": "Pathfinder",
+                  "description": "AI agent that turns a job search into a structured day-by-day plan.",
+                  "tags": [
+                        "AI Agent",
+                        "Python"
+                  ],
+                  "liveUrl": "https://claude.ai/artifact/7xcjWXDu5e3N6VVdUBPKKy",
+                  "githubUrl": "https://github.com/Farid228"
+            }
       ],
-      certifications: [
-        { id: 1, code: "IBM-AI-01", milestone: "07.10.2026", title: "AI Fundamentals: Foundations for Understanding AI", courseUrl: "https://ibm.biz/BdbBS4", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 2, code: "IBM-AI-02", milestone: "07.10.2026", title: "AI Fundamentals: Language and Vision in AI", courseUrl: "https://ibm.biz/Bdb8w6", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 3, code: "IBM-AI-03", milestone: "Final Portfolio", title: "AI Literacy", courseUrl: "https://ibm.biz/BdeReN", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 4, code: "IBM-AI-04", milestone: "Final Portfolio", title: "AI-Enabled Applications for Customer Service", courseUrl: "http://ibm.biz/Bde3Xp", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 5, code: "IBM-AI-05", milestone: "Final Portfolio", title: "Artificial Intelligence Fundamentals", courseUrl: "https://skills.yourlearning.ibm.com/activity/PLAN-7913EE1DB030", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 6, code: "IBM-AI-06", milestone: "Final Portfolio", title: "Craft Precise Prompts for AI Models", courseUrl: "https://ibm.biz/BdbkLm", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 7, code: "IBM-AI-07", milestone: "Final Portfolio", title: "Explore Emerging Tech", courseUrl: "https://ibm.biz/BdGkad", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 8, code: "IBM-AI-08", milestone: "Final Portfolio", title: "Generative AI Essentials: Using LLMs to Work with Data", courseUrl: "https://ibm.biz/BdbsTG", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 9, code: "IBM-AI-09", milestone: "Final Portfolio", title: "Getting Started with Generative AI", courseUrl: "https://ibm.biz/Bde7Me", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 10, code: "IBM-AI-10", milestone: "Final Portfolio", title: "Make Agentic AI Work for You", courseUrl: "https://ibm.biz/BdbsTC", certUrl: "", pptUrl: "", videoUrl: "" },
-        { id: 11, code: "IBM-AI-11", milestone: "Final Portfolio", title: "Retrieval-Augmented Generation for Enhanced AI Outputs", courseUrl: "https://ibm.biz/Bdb8TG", certUrl: "", pptUrl: "", videoUrl: "" }
+      "certifications": [
+            {
+                  "id": 1,
+                  "code": "IBM-AI-01",
+                  "milestone": "07.10.2026",
+                  "title": "AI Fundamentals: Foundations for Understanding AI",
+                  "courseUrl": "https://ibm.biz/BdbBS4",
+                  "certUrl": "https://www.credly.com/badges/ec1aa329-b066-46e1-a089-add7b9046c5a/print",
+                  "pptUrl": "https://docs.google.com/presentation/d/1C10AH36sOcE84WsRazw0IKqG0iMONHWL/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 2,
+                  "code": "IBM-AI-02",
+                  "milestone": "07.10.2026",
+                  "title": "AI Fundamentals: Language and Vision in AI",
+                  "courseUrl": "https://ibm.biz/Bdb8w6",
+                  "certUrl": "https://www.credly.com/badges/2afd80b0-e294-44bc-9c4d-0eb24769c38c",
+                  "pptUrl": "https://docs.google.com/presentation/d/1RXfoLLAZrKflUlF7ci4vVSdcVwFZGuXQ/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 3,
+                  "code": "IBM-AI-03",
+                  "milestone": "Final Portfolio",
+                  "title": "AI Literacy",
+                  "courseUrl": "https://ibm.biz/BdeReN",
+                  "certUrl": "https://www.credly.com/badges/bb21b9de-443d-4c4d-8095-45ebf41e1708/print",
+                  "pptUrl": "https://docs.google.com/presentation/d/1NxxlflMs5SUxnR3gy9rNOuSvxR5u6AWU/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 4,
+                  "code": "IBM-AI-04",
+                  "milestone": "Final Portfolio",
+                  "title": "AI-Enabled Applications for Customer Service",
+                  "courseUrl": "http://ibm.biz/Bde3Xp",
+                  "certUrl": "https://www.credly.com/badges/515bf413-851f-4d13-bcd0-d1d68b2bf0fe/public_url",
+                  "pptUrl": "https://docs.google.com/presentation/d/1bX1rYBPxCI-Y5umtoRmUvloJjh8o1tux/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 5,
+                  "code": "IBM-AI-05",
+                  "milestone": "Final Portfolio",
+                  "title": "Artificial Intelligence Fundamentals",
+                  "courseUrl": "https://skills.yourlearning.ibm.com/activity/PLAN-7913EE1DB030",
+                  "certUrl": "https://www.credly.com/badges/9e089daa-0dce-4c0a-907f-53a7cfc070c4/public_url",
+                  "pptUrl": "https://docs.google.com/presentation/d/1nIGxn_XiPefOkL41xC752Yrz9vDnsXNj/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 6,
+                  "code": "IBM-AI-06",
+                  "milestone": "Final Portfolio",
+                  "title": "Craft Precise Prompts for AI Models",
+                  "courseUrl": "https://ibm.biz/BdbkLm",
+                  "certUrl": "https://www.credly.com/badges/fb3d0aaf-4731-4f55-8bf9-74c4c5395431/print",
+                  "pptUrl": "https://docs.google.com/presentation/d/1t6fxhyRX1iICsJzkqR-XOfCUropc1Ss8/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 7,
+                  "code": "IBM-AI-07",
+                  "milestone": "Final Portfolio",
+                  "title": "Explore Emerging Tech",
+                  "courseUrl": "https://ibm.biz/BdGkad",
+                  "certUrl": "https://www.credly.com/badges/92a2832f-4a96-4c2d-9338-91ea52317413/public_url",
+                  "pptUrl": "https://docs.google.com/presentation/d/1VWC0F_YUHogffNlb5U73KV8_T1NxUAXK/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 8,
+                  "code": "IBM-AI-08",
+                  "milestone": "Final Portfolio",
+                  "title": "Generative AI Essentials: Using LLMs to Work with Data",
+                  "courseUrl": "https://ibm.biz/BdbsTG",
+                  "certUrl": "https://www.credly.com/badges/8378e078-287f-458d-b5cb-6a6a5b60cc03/print",
+                  "pptUrl": "https://docs.google.com/presentation/d/1b5k-Ag3B5olVctVkWwEWjTTjE9FlFibE/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 9,
+                  "code": "IBM-AI-09",
+                  "milestone": "Final Portfolio",
+                  "title": "Getting Started with Generative AI",
+                  "courseUrl": "https://ibm.biz/Bde7Me",
+                  "certUrl": "https://www.credly.com/badges/f1791a5e-2799-41e7-9f2f-2ad83813ee7a/print",
+                  "pptUrl": "https://docs.google.com/presentation/d/1pMuvQPTzKivqnf7Fpx6itHdLxx15_yhU/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 10,
+                  "code": "IBM-AI-10",
+                  "milestone": "Final Portfolio",
+                  "title": "Make Agentic AI Work for You",
+                  "courseUrl": "https://ibm.biz/BdbsTC",
+                  "certUrl": "https://www.credly.com/badges/3f470066-e7d6-4615-bf46-151c40b566bb/public_url",
+                  "pptUrl": "https://docs.google.com/presentation/d/1MwxE0LA8ncx2-8EyRJCxyvxP-iUEypCd/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            },
+            {
+                  "id": 11,
+                  "code": "IBM-AI-11",
+                  "milestone": "Final Portfolio",
+                  "title": "Retrieval-Augmented Generation for Enhanced AI Outputs",
+                  "courseUrl": "https://ibm.biz/Bdb8TG",
+                  "certUrl": "https://www.credly.com/badges/3f1f559d-2664-4362-925c-d36f1379b810/print",
+                  "pptUrl": "https://docs.google.com/presentation/d/1U2jgusNmeRxbNpX2suS8No0DhD7GR297/edit?usp=drive_link&ouid=104510764101274372433&rtpof=true&sd=true",
+                  "videoUrl": "https://drive.google.com/drive/folders/1k-Ul4vJpnAcBEMx1-HJsbklpaFAbWUS0?usp=sharing"
+            }
       ],
-      tasks: [
-        { date: "30.09.2026", title: "Profile & Project Idea (Improved Version)", status: "Completed", note: "ATS CV, LinkedIn, GitHub, and multi-agent project pitch." },
-        { date: "07.10.2026", title: "Job Prep & First 2 IBM Courses", status: "Completed", note: "Cover letter, profile review updates, and IBM-AI-01 & IBM-AI-02." }
+      "tasks": [
+            {
+                  "date": "30.09.2026",
+                  "title": "Profile & Project Idea (Improved Version)",
+                  "status": "Completed",
+                  "note": "ATS CV, LinkedIn, GitHub, and multi-agent project pitch."
+            },
+            {
+                  "date": "07.10.2026",
+                  "title": "Job Prep & First 2 IBM Courses",
+                  "status": "Completed",
+                  "note": "Cover letter, profile review updates, and IBM-AI-01 & IBM-AI-02."
+            }
       ]
-    };
+};
 
     let state = loadState();
     let editMode = false;
